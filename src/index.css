@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Sofia Sans Extra Condensed', 'Oswald', sans-serif;
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-reader: 'Newsreader', Georgia, serif;
+    --font-sans: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+
+    --stone-100: #f5f0e8;
+    --stone-200: #e9e0d2;
+    --champagne: #d6bc96;
+    --champagne-soft: #e5d2b5;
+    --ink-dark: #161311;
+    --surface-dark: #11100f;
+    --surface-card: #1a1816;
+    --accent-pop: #b5482a;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--surface-dark);
+    color: #f5f0e8;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Subtle dot-matrix / halftone overlay matching the inspo */
+.bg-halftone-light {
+  background-image: radial-gradient(rgba(22, 19, 17, 0.14) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+.bg-halftone-dark {
+  background-image: radial-gradient(rgba(245, 240, 232, 0.14) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+/* Architectural graph-paper grid for Work diagram panels */
+.bg-arch-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(22, 19, 17, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 19, 17, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Outlined display text for kinetic hero & skills marquee */
+.text-stroke-dark {
+  /* The fill covers the inner half of the stroke, hiding where parts of a letter overlap */
+  -webkit-text-stroke: 3px #8f8b88;
+  paint-order: stroke fill;
+  color: #f5f0e8;
+}
+
+.text-stroke-light {
+  -webkit-text-stroke: 1.5px rgba(244, 243, 248, 0.4);
+  color: transparent;
+}
+
+.text-stroke-lavender {
+  -webkit-text-stroke: 1.5px rgba(184, 166, 240, 0.65);
+  color: transparent;
+}
+
+/* Skills marquee */
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-left {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: marquee-left 56s linear infinite;
+  }
+}
+
+.animate-marquee-right {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: marquee-right 64s linear infinite;
+  }
+}
+
+.marquee-paused {
+  animation-play-state: paused !important;
+}
+
+/* Hide scrollbars on horizontal work track while keeping scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

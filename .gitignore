@@ -1,0 +1,7 @@
+node_modules
+dist
+.vercel
+.env*
+
+# Old versions and reference media, kept locally
+_archive
