@@ -8,7 +8,7 @@
 </a>
 
 <p align="center">
-  <a href="https://sarawagh-portfolio.vercel.app"><img src="docs/link-site.webp" alt="See the site" width="32.5%" /></a>
-  <a href="https://www.linkedin.com/in/sarawagh/"><img src="docs/link-linkedin.webp" alt="LinkedIn" width="32.5%" /></a>
-  <a href="https://github.com/sarawagh27?tab=repositories"><img src="docs/link-projects.webp" alt="More projects" width="32.5%" /></a>
+  <a href="https://sarawagh-portfolio.vercel.app"><img src="docs/link-site.webp" alt="See the site" width="32%" /></a>
+  <a href="https://www.linkedin.com/in/sarawagh/"><img src="docs/link-linkedin.webp" alt="LinkedIn" width="32%" /></a>
+  <a href="https://github.com/sarawagh27?tab=repositories"><img src="docs/link-projects.webp" alt="More projects" width="32%" /></a>
 </p>
